@@ -51,7 +51,7 @@ A key part of the project was understanding what one row actually represented be
 ## My Approach
 
 ### 1) Loading and staging the data
-I first loaded the raw CSV into MySQL, then created a staging table to work safely without touching the original load.
+I first converted the raw .xlsx file into a .CSV file and loaded it into MySQL Workbench, then created a staging table to work safely without touching the original load.
 
 ### 2) Cleaning and type conversion
 I standardized the data types so analysis would be reliable:
